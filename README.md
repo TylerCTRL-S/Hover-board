@@ -26,7 +26,6 @@ Needs Python 3.x and a webcam.
 
 ```bash
 git clone https://github.com/[your-username]/[repo-name].git
-cd [repo-name]
 pip install mediapipe==1.4.0
 pip install numpy==2.5.5
 pip install opencv-contrib-python
